@@ -16,8 +16,8 @@ jobs:
     timeout-minutes: 60
    
     steps:
-      - uses: actions/checkout@v3
-      - uses: actions/setup-python@v3
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: 3.15
       - run: sudo apt-get install libsndfile1 pandoc
