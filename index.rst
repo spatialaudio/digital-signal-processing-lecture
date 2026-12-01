@@ -50,6 +50,7 @@ Random Signals and LTI Systems
     :maxdepth: 3
     
     random_signals_LTI_systems/introduction
+    random_signals_LTI_systems/probability_density_function
     random_signals_LTI_systems/linear_mean
     random_signals_LTI_systems/correlation_functions
     random_signals_LTI_systems/acoustic_impulse_response_measurement
