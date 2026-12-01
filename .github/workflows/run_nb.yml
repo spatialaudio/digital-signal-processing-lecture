@@ -39,9 +39,8 @@ jobs:
     - run: pip install -r requirements.txt  
     - run: pip install -r ci/requirements.txt   
 
-    - name: Install PortAudio library
-      run: sudo apt-get install libportaudio2
-    - run: sudo apt-get install libasound-dev
+    - name: Install PortAudio and ALSA libraries
+      run: sudo apt-get update && sudo apt-get install -y libportaudio2 libasound2-dev
 
     - name: Find notebooks
       id: find-notebooks

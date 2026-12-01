@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: 3.15
-      - run: sudo apt-get install libsndfile1 pandoc
+      - run: sudo apt-get update && sudo apt-get install -y libsndfile1 pandoc
       - run: pip install -r requirements.txt
       - run: pip install -r ci/requirements.txt   
       - run: python -m sphinx . _build/ -b html
