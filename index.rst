@@ -37,6 +37,7 @@ Random Signals
     random_signals/correlation_functions
     random_signals/power_spectral_densities
     random_signals/independent
+    random_signals/speech_independence
     random_signals/important_distributions
     random_signals/white_noise
     random_signals/superposition
