@@ -58,6 +58,7 @@ Random Signals and LTI Systems
     random_signals_LTI_systems/wiener_filter
     random_sigmals_LTI_systems/wiener_filter_speech_denoising
     random_signals_LTI_systems/linear_prediction
+    random_signals_LTI_systems/summary
 
 
 Spectral Estimation for Random Signals
